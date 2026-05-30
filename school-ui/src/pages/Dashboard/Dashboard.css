@@ -1,0 +1,41 @@
+.student-box {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: .3s;
+}
+
+.student-box:hover {
+  transform: translateY(-3px);
+}
+
+.stats-container {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.chart-box {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.incident-btn {
+  margin-top: 20px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.incident-btn:hover {
+  background: #b91c1c;
+  transform: scale(1.05);
+}

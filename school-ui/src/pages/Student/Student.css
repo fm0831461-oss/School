@@ -1,0 +1,78 @@
+.students-container {
+  padding: 30px;
+  background: #fafafa;
+  min-height: 100vh;
+}
+
+.page-title {
+  color: #c62828;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  width: 300px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #c62828;
+  box-shadow: 0 0 8px rgba(198, 40, 40, 0.3);
+}
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.students-table th {
+  background: #c62828;
+  color: white;
+  padding: 15px;
+}
+
+.students-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.students-table tr:hover {
+  background: #fff5f5;
+  transition: 0.3s;
+}
+
+.btn-dashboard,
+.btn-incidents {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn-dashboard {
+  background: #c62828;
+}
+
+.btn-incidents {
+  background: #8e2424;
+  margin-left: 5px;
+}
+
+.btn-dashboard:hover,
+.btn-incidents:hover {
+  transform: scale(1.05);
+}
+
+.loading {
+  padding: 20px;
+}

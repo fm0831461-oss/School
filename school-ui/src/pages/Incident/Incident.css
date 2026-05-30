@@ -1,0 +1,146 @@
+body {
+  background: #fff7f7;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== FORM CARD ===== */
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+
+  padding: 18px;
+  margin-bottom: 25px;
+
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid #ffd0d0;
+  border-radius: 16px;
+
+  box-shadow: 0 10px 25px rgba(229, 57, 53, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.form input,
+.form select {
+  padding: 11px 12px;
+  border-radius: 10px;
+  border: 1px solid #f2b6b6;
+  outline: none;
+  min-width: 180px;
+  transition: all 0.25s ease;
+  background: #fff;
+}
+
+.form input:focus,
+.form select:focus {
+  border-color: #e53935;
+  box-shadow: 0 0 0 4px rgba(229, 57, 53, 0.15);
+}
+
+/* ===== BUTTONS ===== */
+.form button {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* primary (Add / Update) */
+.form button:first-of-type {
+  background: linear-gradient(135deg, #e53935, #b71c1c);
+  color: white;
+  box-shadow: 0 6px 15px rgba(229, 57, 53, 0.25);
+}
+
+.form button:first-of-type:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(229, 57, 53, 0.3);
+}
+
+/* secondary (Cancel) */
+.form button:not(:first-of-type) {
+  background: white;
+  color: #e53935;
+  border: 1px solid #e53935;
+}
+
+.form button:not(:first-of-type):hover {
+  background: #ffe3e3;
+}
+
+/* ===== TABLE CONTAINER ===== */
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+
+  box-shadow: 0 12px 30px rgba(229, 57, 53, 0.08);
+}
+
+/* HEADER */
+.table th {
+  background: linear-gradient(135deg, #e53935, #c62828);
+  color: white;
+  padding: 14px;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.6px;
+}
+
+/* CELLS */
+.table td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #ffe1e1;
+  background: #fff;
+  transition: 0.2s;
+}
+
+/* hover row */
+.table tr:hover td {
+  background: #fff0f0;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.table button {
+  padding: 7px 10px;
+  margin: 0 4px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+/* edit */
+.table button:first-child {
+  background: #ffb300;
+  color: white;
+}
+
+.table button:first-child:hover {
+  transform: scale(1.05);
+}
+
+/* delete */
+.table button:last-child {
+  background: #e53935;
+  color: white;
+}
+
+.table button:last-child:hover {
+  transform: scale(1.05);
+  background: #b71c1c;
+}
+
+/* ===== EMPTY STATE FEEL (optional) ===== */
+.table td:empty {
+  color: #aaa;
+}
